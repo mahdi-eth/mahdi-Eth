@@ -7,8 +7,6 @@
 - **Role:** Engineer — currently working on agentic architectures and building backend systems  
 - **Ambitions:** To build the impossible, to know the unknown.
 - **Languages:** Persian, English
-- **Current Role:**
-    -  **Engineer** at **Chadco** — Designing and implementing scalable backend systems for high-impact projects such as **[AnyWhereAnyCar](https://anywhereanycar.com)**. Focused on performance, architecture, and execution.
 
 <br/>
 <br/>
