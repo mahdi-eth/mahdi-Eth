@@ -1,58 +1,11 @@
-<h1 align="center">Hello!<a href="#"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px"></a> Welcome to my humble abode in the Digital World.</h1> 
+<h1 align="center">Hello!<a href="#"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px"></a> Welcome.</h1> 
 
 # Who am I?
 
 - **Name:** Mahdi Ettehadnejad
-- **Age:** 19
-- **Role:** Engineer — currently working on agentic architectures and building backend systems  
+- **Age:** 20
+- **Role:** Direct Responsible Individual. I own a problem, then solve it. From Sales to product management to research to engineering.
 - **Ambitions:** To build the impossible, to know the unknown.
-- **Languages:** Persian, English
-
-<br/>
-<br/>
-
-# 💫 About Me:
-
-Hey! 👋 I'm Mahdi Ettehadnejad, a 19-year-old engineer. Currently focused on AI, ML, and backend systems. 💻⚙️ I'm deeply driven by the desire to build intelligent systems that serve humanity, as extensions of thought, care, and creativity.
-Right now, I’m building real-world systems powered by LLMs, retrieval pipelines, deep learning, and robust infrastructure—while researching about cognitive architectures and the deeper mechanics of intelligence. 
-Let's collaborate and shape the future together. ✨
-
-
-
-<br/>
-<br/>
-
-
-# 🧰 Tools & Technologies I Use
-
-## 🧠 Machine Learning, Deep Learning & RAG
-
-- **Core Frameworks**: TensorFlow, PyTorch, Keras, scikit-learn, MLflow, DVC  
-- **Signal & Data Processing**: NumPy, Pandas, SciPy, librosa, OpenCV  
-- **LLM Engineering & Orchestration**: OpenAI API, Gemini API, LangChain, Haystack, LangSmith  
-- **Training & Fine-Tuning**: Prompt design, RLHF concepts, LoRA, adapters, hyperparameter tuning  
-- **Stateful Memory & Retrieval**: RAG pipelines, vector search, chunking strategies, JSON schema validation  
-- **Vector & Graph Stores**: FAISS, pgvector, Qdrant, Weaviate, Neo4j (graph-based knowledge DB)  
-- **Experiment Tracking & Ops**: MLflow, Weights & Biases, DVC  
-- **Use Cases**: Conversational agents, multi-agent reasoning, personalized assistants, long-context workflows
-
-## 🧱 Software & Infrastructure
-
-- **Languages**: Python, Go, TypeScript, JavaScript  
-- **Frameworks**: FastAPI, Flask, NestJS, Express.js, Streamlit  
-- **Architectures**: Clean Architecture, microservices, event-driven design, WebSocket services  
-- **Databases**: PostgreSQL, MySQL, MongoDB, Redis, SQLite  
-- **Messaging & Streaming**: Apache Kafka, RabbitMQ, Redis Streams  
-- **Testing & Observability**: Pytest, Jest, Postman, Prometheus, Grafana  
-- **CI/CD & DevOps**: Docker, Docker Compose, GitHub Actions, Nginx, AWS S3 & Lambda, Cloudflare DNS  
-
-
-<br/>
-<br/>
-<br/>
-<be/>
-<be/>
-
 
 ## Connect with me 🔭
 
@@ -65,32 +18,6 @@ Let's collaborate and shape the future together. ✨
 <br/>
 <br/>
 <br/>
-
-## 🏆 Github Profile Trophy 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-ten.vercel.app/?username=mahdi-Eth&column=5&theme=radical&margin-w=15&margin-h=15" alt="mahdi-Eth" /></a></p>
-
-<!--
-<br/>
-<br/>
-
-## 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mahdi-eth&limit=5&theme=radical&combine_all_yearly_contributions=true)
--->
-
-<br/>
-<br/>
-	
-<a href="#">
-	
-## 📊 GitHub Stats:
-
-![Top Langs](https://github-readme-stats-mahdieths-projects.vercel.app/api/top-langs/?username=mahdi-eth&layout=compact&theme=radical&langs_count=40&size_weight=0.2&count_weight=.4&hide=html,css,scss,blade,php)
-	
-<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=mahdi-Eth&show_icons=true&theme=radical) -->
-	
-![GitHub Streak](https://streak-stats.demolab.com?user=mahdi-Eth&theme=radical)
-	
-<a/>
 
 <br/>
 <hr/>
