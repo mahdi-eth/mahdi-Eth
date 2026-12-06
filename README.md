@@ -1,28 +1,21 @@
-<h1 align="center">Hello!<a href="#"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px"></a> Welcome.</h1> 
+# Mahdi
 
-# Who am I?
+I build AI systems and backend infrastructure. My independent research focuses on what agents can infer from limited observations and how to measure training tradeoffs under hard hardware limits.
 
-- **Name:** Mahdi Ettehadnejad
-- **Age:** 20
-- **Role:** Direct Responsible Individual. I own a problem, then solve it. From Sales to product management to research to engineering.
-- **Ambitions:** To build the impossible, to know the unknown.
+## Independent research
 
-## Connect with me 🔭
+- [On the Mathematics of Unexecuted Agents Under Finite Information](https://github.com/mahdi-eth/unexecuted-agents) studies when an agent can sample a modified output distribution through its original finite observation channels. The repository includes mathematical checks and experiment artifacts. [Zenodo preprint](https://doi.org/10.5281/zenodo.24783350).
+- [Memory-Efficient Training Techniques Under Extreme VRAM Constraints](https://github.com/mahdi-eth/vram-constrained-training) contains the data, analysis scripts, and CUDA excerpts for a controlled training-memory ablation on a 4 GB GPU.
 
-<a href="https://www.linkedin.com/in/mahdi-ettehadnejad-86a0b323a/"><img align="left" alt="LinkedIn" width="36px" src="https://user-images.githubusercontent.com/99660553/225256493-e9b67f2a-b6a5-4b69-a3a5-ec9e2699d713.png" /></a>
-<a href="https://t.me/mahdi_eth7895"><img align="left" alt="Telegram" width="36px" src="https://user-images.githubusercontent.com/99660553/225257690-c81f23a0-b345-4237-94bf-1aae938494d8.png" /></a>
-<a href="https://twitter.com/MahdiEttehad"><img align="left" alt="Twitter" width="36px" src="https://user-images.githubusercontent.com/99660553/225258675-6fd10281-6902-4ff7-a819-d69b3e312653.png" /></a>
-<a href="mailto:mahdi.ettehad85@gmail.com"><img align="left" alt="Gmail" width="36px" src="https://user-images.githubusercontent.com/99660553/225258851-2d990bdd-544c-42d7-b638-7b74e5736e3b.png" /></a>
+## AI engineering
 
-<br/>
-<br/>
-<br/>
-<br/>
+- [HippoRAG](https://github.com/mahdi-eth/HippoRAG) implements graph-based retrieval with open information extraction and Personalized PageRank.
+- [ARAG](https://github.com/mahdi-eth/ARAG-RecSys) implements a four-agent recommendation pipeline with FAISS and a synthetic catalog.
+- [Reflexion](https://github.com/mahdi-eth/Reflexion) implements verbal feedback and episodic memory for coding tasks.
 
-<br/>
-<hr/>
-<br/>
+## Backend systems
 
-<div align="center">
-  <img height="200" width="800" src="http://employees.oneonta.edu/bugyijp/cart306/may-the-source-img.png"  />
-</div>
+- [Online Store Microservices](https://github.com/mahdi-eth/online-store-microservices) demonstrates three services in Go with NATS and separate data stores.
+- [Real-Time Chat](https://github.com/mahdi-eth/real-time-chat-app) uses Go, WebSockets, and Redis to deliver messages and store chat history.
+
+Contact [mahdi.ettehad85@gmail.com](mailto:mahdi.ettehad85@gmail.com).
